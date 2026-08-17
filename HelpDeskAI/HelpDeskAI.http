@@ -1,0 +1,34 @@
+@HelpDeskAI_HostAddress = https://localhost:7209
+
+POST {{HelpDeskAI_HostAddress}}/api/Tickets
+Content-Type: application/json
+###
+
+GET {{HelpDeskAI_HostAddress}}/api/Tickets
+Accept: application/json
+
+###
+
+GET {{HelpDeskAI_HostAddress}}/api/Tickets/1
+Accept: application/json
+
+###
+
+PUT {{HelpDeskAI_HostAddress}}/api/Tickets/1
+Content-Type: application/json
+
+{
+  "title": "Outlook hala açılmıyor",
+  "description": "Restart sonrası sorun devam ediyor.",
+  "createdBy": "Çağlayan"
+}
+
+###
+
+DELETE {{HelpDeskAI_HostAddress}}/api/Tickets/1
+
+{
+  "title": "Outlook açılmıyor",
+  "description": "Mail gönderirken uygulama kapanıyor.",
+  "createdBy": "Çağlayan"
+}
